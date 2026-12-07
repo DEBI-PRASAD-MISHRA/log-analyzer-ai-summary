@@ -1,0 +1,11 @@
+2026-04-01T08:01:00Z INFO Startup Worker ready
+2026-04-01T08:10:00Z WARN SlowQuery Query crossed warning threshold
+2026-04-01T09:02:00Z ERROR Timeout Upstream response exceeded deadline
+2026-04-01T09:07:00Z ERROR Timeout Retry deadline exceeded
+2026-04-01T09:20:00Z ERROR DatabaseError Database connection interrupted
+2026-04-01T09:32:00Z INFO Recovery Reconnected to database
+2026-04-01T09:51:00Z ERROR Timeout Request exceeded deadline
+2026-04-01T10:03:00Z INFO Heartbeat Worker healthy
+2026-04-01T10:12:00Z ERROR ValidationError Example record has no identifier
+2026-04-01T10:19:00Z ERROR DatabaseError Example transaction timed out
+2026-04-01T11:00:00Z INFO Heartbeat Worker healthy
